@@ -15,5 +15,6 @@ class SommeTest extends TestCase
         $response->assertSee('3');
         $response->assertSee('5');
         $response->assertSee('8');
+        $response->assertViewHas('somme', 8);
     }
 }
